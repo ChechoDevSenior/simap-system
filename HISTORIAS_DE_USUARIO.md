@@ -35,7 +35,7 @@ Implementada
 HU-05. Mensaje cuando no existen resultados de búsqueda
 
 Como usuario del sistema SIMAP, quiero recibir un mensaje cuando una búsqueda no encuentre coincidencias, para saber que no existen registros relacionados con el término consultado.
-Pendiente de implementación
+Implementada.
 - Permitir buscar registros.
 - Mostrar los registros que coincidan con el término.
 - Mostrar un mensaje cuando no existan coincidencias.
